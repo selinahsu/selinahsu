@@ -54,7 +54,12 @@ typings/
 # dotenv environment variable files
 .env*
 
-# gatsby files
+# Build outputs
+dist
+dist-ssr
+*.local
+
+# gatsby files (legacy)
 .cache/
 public
 

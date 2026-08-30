@@ -61,7 +61,6 @@ dist-ssr
 
 # gatsby files (legacy)
 .cache/
-public
 
 # Mac files
 .DS_Store
